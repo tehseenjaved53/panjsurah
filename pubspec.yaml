@@ -1,0 +1,49 @@
+name: panjsurah
+description: PanjSurah Islamic App with Quranic Surahs, Masnoon Duain, and Darood Shareef.
+publish_to: 'none'
+
+version: 2.2.9+10452
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.1
+  google_mobile_ads: ^5.1.0
+  font_awesome_flutter: ^10.7.0
+  supabase_flutter: ^2.6.0
+  shared_preferences: ^2.2.2
+  package_info_plus: ^8.0.0
+  url_launcher: ^6.3.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/data/
+    - assets/fonts/
+    - assets/imgs/
+    - assets/imgs/names/
+    - assets/imgs/surah/
+
+  fonts:
+    - family: Al Qalam Quran
+      fonts:
+        - asset: assets/fonts/Al Qalam Quran.ttf
+    - family: MUHAMMADI QURANIC FONT
+      fonts:
+        - asset: assets/fonts/MUHAMMADI QURANIC FONT.ttf
+    - family: AcehDarusalam
+      fonts:
+        - asset: assets/fonts/AcehDarusalam.ttf
